@@ -1,0 +1,758 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Sofia Rose - Creative Visual Designer</title>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700;800&display=swap" rel="stylesheet">
+    <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:wght@400;500;600;700&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0/css/all.min.css">
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <!-- Cursor Follower -->
+    <div class="cursor-follower"></div>
+    
+    <!-- Loading Screen -->
+    <div class="loading-screen" id="loadingScreen">
+        <div class="loading-content">
+            <div class="loading-logo">SR</div>
+            <div class="loading-text">Sofia Rose</div>
+            <div class="loading-bar">
+                <div class="loading-progress"></div>
+            </div>
+        </div>
+    </div>
+
+    <!-- Navigation -->
+    <nav class="navbar">
+        <div class="nav-container">
+            <div class="nav-logo">
+                <span class="logo-text">SR</span>
+                <span class="logo-subtitle">Sofia Rose</span>
+            </div>
+            <ul class="nav-menu">
+                <li><a href="#home" class="nav-link">Home</a></li>
+                <li><a href="#about" class="nav-link">About</a></li>
+                <li><a href="#services" class="nav-link">Services</a></li>
+                <li><a href="#portfolio" class="nav-link">Portfolio</a></li>
+                <li><a href="#process" class="nav-link">Process</a></li>
+                <li><a href="#testimonials" class="nav-link">Testimonials</a></li>
+                <li><a href="#contact" class="nav-link">Contact</a></li>
+            </ul>
+            <div class="nav-cta">
+                <button class="btn btn-nav" onclick="scrollToSection('contact')">Let's Talk</button>
+            </div>
+            <div class="hamburger">
+                <span></span>
+                <span></span>
+                <span></span>
+            </div>
+        </div>
+    </nav>
+
+    <!-- Hero Section -->
+    <section id="home" class="hero">
+        <div class="hero-background">
+            <div class="floating-shapes">
+                <div class="shape shape-1"></div>
+                <div class="shape shape-2"></div>
+                <div class="shape shape-3"></div>
+                <div class="shape shape-4"></div>
+            </div>
+            <div class="gradient-overlay"></div>
+        </div>
+        <div class="hero-content">
+            <div class="hero-text">
+                <div class="hero-greeting">Hello, I'm</div>
+                <h1 class="hero-title">
+                    <span class="title-line">Sofia</span>
+                    <span class="title-line highlight">Rose</span>
+                </h1>
+                <p class="hero-tagline">Creative Visual Designer crafting elegant & inspiring brand experiences with a feminine touch</p>
+                <div class="hero-stats">
+                    <div class="stat-item">
+                        <span class="stat-number">150+</span>
+                        <span class="stat-label">Projects</span>
+                    </div>
+                    <div class="stat-item">
+                        <span class="stat-number">50+</span>
+                        <span class="stat-label">Happy Clients</span>
+                    </div>
+                    <div class="stat-item">
+                        <span class="stat-number">5</span>
+                        <span class="stat-label">Years Experience</span>
+                    </div>
+                </div>
+                <div class="hero-buttons">
+                    <button class="btn btn-primary" onclick="scrollToSection('portfolio')">View Work</button>
+                    <button class="btn btn-outline" onclick="scrollToSection('contact')">Get In Touch</button>
+                    <button class="btn btn-download" onclick="downloadResume()">
+                        <i class="fas fa-download"></i> Resume
+                    </button>
+                </div>
+            </div>
+            <div class="hero-showcase">
+                <div class="showcase-header">
+                    <h3>Featured Work</h3>
+                    <div class="showcase-controls">
+                        <button class="showcase-nav prev" onclick="changeShowcase(-1)">‹</button>
+                        <button class="showcase-nav next" onclick="changeShowcase(1)">›</button>
+                    </div>
+                </div>
+                <div class="showcase-grid">
+                    <div class="showcase-item" data-category="branding">
+                        <img src="https://images.pexels.com/photos/3184291/pexels-photo-3184291.jpeg?auto=compress&cs=tinysrgb&w=400" alt="Branding Project">
+                        <div class="showcase-overlay">
+                            <div class="overlay-content">
+                                <span class="overlay-title">Bloom Beauty</span>
+                                <span class="overlay-category">Brand Identity</span>
+                            </div>
+                        </div>
+                    </div>
+                    <div class="showcase-item" data-category="ui-ux">
+                        <img src="https://images.pexels.com/photos/3184465/pexels-photo-3184465.jpeg?auto=compress&cs=tinysrgb&w=400" alt="UI/UX Project">
+                        <div class="showcase-overlay">
+                            <div class="overlay-content">
+                                <span class="overlay-title">Wellness App</span>
+                                <span class="overlay-category">UI/UX Design</span>
+                            </div>
+                        </div>
+                    </div>
+                    <div class="showcase-item" data-category="poster">
+                        <img src="https://images.pexels.com/photos/3184339/pexels-photo-3184339.jpeg?auto=compress&cs=tinysrgb&w=400" alt="Poster Design">
+                        <div class="showcase-overlay">
+                            <div class="overlay-content">
+                                <span class="overlay-title">Art Exhibition</span>
+                                <span class="overlay-category">Poster Design</span>
+                            </div>
+                        </div>
+                    </div>
+                    <div class="showcase-item" data-category="digital">
+                        <img src="https://images.pexels.com/photos/3184418/pexels-photo-3184418.jpeg?auto=compress&cs=tinysrgb&w=400" alt="Digital Art">
+                        <div class="showcase-overlay">
+                            <div class="overlay-content">
+                                <span class="overlay-title">Floral Series</span>
+                                <span class="overlay-category">Digital Art</span>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+        <div class="scroll-indicator">
+            <div class="scroll-text">Scroll to explore</div>
+            <div class="scroll-arrow"></div>
+        </div>
+    </section>
+
+    <!-- About Section -->
+    <section id="about" class="about">
+        <div class="container">
+            <div class="section-header">
+                <h2 class="section-title">About Me</h2>
+                <p class="section-subtitle">Passionate about creating beautiful visual stories that inspire, empower, and connect</p>
+            </div>
+            <div class="about-content">
+                <div class="about-text">
+                    <h3>Where Creativity Meets Purpose</h3>
+                    <p>With over 5 years of experience in graphic design, I specialize in creating beautiful, meaningful visual identities that celebrate femininity and empower brands. My approach combines artistic intuition with strategic thinking to deliver designs that not only captivate but also inspire action.</p>
+                    <p>I believe design has the power to change perspectives and create positive impact. Whether it's empowering a female entrepreneur's brand or designing for social causes, I bring passion, creativity, and a unique feminine perspective to every project.</p>
+                    <div class="about-highlights">
+                        <div class="highlight-item">
+                            <i class="fas fa-heart"></i>
+                            <span>Passionate about empowering women through design</span>
+                        </div>
+                        <div class="highlight-item">
+                            <i class="fas fa-palette"></i>
+                            <span>Specializing in elegant, feminine aesthetics</span>
+                        </div>
+                        <div class="highlight-item">
+                            <i class="fas fa-award"></i>
+                            <span>Award-winning designs featured in design blogs</span>
+                        </div>
+                    </div>
+                    <div class="skills-grid">
+                        <div class="skill-item">
+                            <span class="skill-name">Brand Identity</span>
+                            <div class="skill-bar">
+                                <div class="skill-progress" style="width: 95%"></div>
+                            </div>
+                        </div>
+                        <div class="skill-item">
+                            <span class="skill-name">UI/UX Design</span>
+                            <div class="skill-bar">
+                                <div class="skill-progress" style="width: 88%"></div>
+                            </div>
+                        </div>
+                        <div class="skill-item">
+                            <span class="skill-name">Print Design</span>
+                            <div class="skill-bar">
+                                <div class="skill-progress" style="width: 92%"></div>
+                            </div>
+                        </div>
+                        <div class="skill-item">
+                            <span class="skill-name">Digital Art</span>
+                            <div class="skill-bar">
+                                <div class="skill-progress" style="width: 85%"></div>
+                            </div>
+                        </div>
+                        <div class="skill-item">
+                            <span class="skill-name">Illustration</span>
+                            <div class="skill-bar">
+                                <div class="skill-progress" style="width: 90%"></div>
+                            </div>
+                        </div>
+                        <div class="skill-item">
+                            <span class="skill-name">Typography</span>
+                            <div class="skill-bar">
+                                <div class="skill-progress" style="width: 93%"></div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+                <div class="about-image">
+                    <div class="image-frame">
+                        <img src="https://images.pexels.com/photos/3184360/pexels-photo-3184360.jpeg?auto=compress&cs=tinysrgb&w=600" alt="Sofia Rose">
+                    </div>
+                    <div class="image-decoration"></div>
+                    <div class="image-decoration-2"></div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Services Section -->
+    <section id="services" class="services">
+        <div class="container">
+            <div class="section-header">
+                <h2 class="section-title">Services</h2>
+                <p class="section-subtitle">Comprehensive design solutions tailored to your unique vision</p>
+            </div>
+            <div class="services-grid">
+                <div class="service-card">
+                    <div class="service-icon">
+                        <i class="fas fa-paint-brush"></i>
+                    </div>
+                    <h3>Brand Identity</h3>
+                    <p>Complete visual identity systems including logos, color palettes, typography, and brand guidelines that capture your essence.</p>
+                    <ul class="service-features">
+                        <li>Logo Design</li>
+                        <li>Brand Guidelines</li>
+                        <li>Color Palette</li>
+                        <li>Typography System</li>
+                    </ul>
+                    <div class="service-price">Starting at $2,500</div>
+                </div>
+                <div class="service-card featured">
+                    <div class="service-badge">Most Popular</div>
+                    <div class="service-icon">
+                        <i class="fas fa-mobile-alt"></i>
+                    </div>
+                    <h3>UI/UX Design</h3>
+                    <p>Beautiful, user-centered digital experiences that delight users and drive conversions with elegant, intuitive interfaces.</p>
+                    <ul class="service-features">
+                        <li>User Research</li>
+                        <li>Wireframing</li>
+                        <li>Prototyping</li>
+                        <li>Visual Design</li>
+                    </ul>
+                    <div class="service-price">Starting at $3,500</div>
+                </div>
+                <div class="service-card">
+                    <div class="service-icon">
+                        <i class="fas fa-image"></i>
+                    </div>
+                    <h3>Print & Digital</h3>
+                    <p>Stunning print materials and digital graphics that make your brand shine across all touchpoints and platforms.</p>
+                    <ul class="service-features">
+                        <li>Poster Design</li>
+                        <li>Social Media Graphics</li>
+                        <li>Marketing Materials</li>
+                        <li>Packaging Design</li>
+                    </ul>
+                    <div class="service-price">Starting at $800</div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Portfolio Section -->
+    <section id="portfolio" class="portfolio">
+        <div class="container">
+            <div class="section-header">
+                <h2 class="section-title">Portfolio</h2>
+                <p class="section-subtitle">A curated collection of beautiful, impactful design work</p>
+            </div>
+            <div class="portfolio-filters">
+                <button class="filter-btn active" data-filter="all">All Work</button>
+                <button class="filter-btn" data-filter="branding">Branding</button>
+                <button class="filter-btn" data-filter="ui-ux">UI/UX</button>
+                <button class="filter-btn" data-filter="illustration">Illustration</button>
+                <button class="filter-btn" data-filter="poster">Posters</button>
+                <button class="filter-btn" data-filter="digital">Digital Art</button>
+            </div>
+            <div class="portfolio-grid">
+                <div class="portfolio-item" data-category="branding">
+                    <div class="portfolio-image">
+                        <img src="https://images.pexels.com/photos/3184291/pexels-photo-3184291.jpeg?auto=compress&cs=tinysrgb&w=600" alt="Bloom Beauty Brand Identity">
+                        <div class="portfolio-overlay">
+                            <div class="overlay-content">
+                                <h3>Bloom Beauty</h3>
+                                <p>Elegant brand identity for organic skincare</p>
+                                <div class="project-tags">
+                                    <span class="tag">Branding</span>
+                                    <span class="tag">Packaging</span>
+                                </div>
+                                <button class="view-project-btn" data-project="bloom">View Project</button>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+                <div class="portfolio-item" data-category="ui-ux">
+                    <div class="portfolio-image">
+                        <img src="https://images.pexels.com/photos/3184465/pexels-photo-3184465.jpeg?auto=compress&cs=tinysrgb&w=600" alt="Wellness Mobile App">
+                        <div class="portfolio-overlay">
+                            <div class="overlay-content">
+                                <h3>Mindful Wellness</h3>
+                                <p>Meditation and wellness mobile app</p>
+                                <div class="project-tags">
+                                    <span class="tag">Mobile</span>
+                                    <span class="tag">UX Research</span>
+                                </div>
+                                <button class="view-project-btn" data-project="wellness">View Project</button>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+                <div class="portfolio-item" data-category="illustration">
+                    <div class="portfolio-image">
+                        <img src="https://images.pexels.com/photos/3184339/pexels-photo-3184339.jpeg?auto=compress&cs=tinysrgb&w=600" alt="Botanical Illustrations">
+                        <div class="portfolio-overlay">
+                            <div class="overlay-content">
+                                <h3>Botanical Series</h3>
+                                <p>Hand-drawn digital botanical illustrations</p>
+                                <div class="project-tags">
+                                    <span class="tag">Illustration</span>
+                                    <span class="tag">Nature</span>
+                                </div>
+                                <button class="view-project-btn" data-project="botanical">View Project</button>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+                <div class="portfolio-item" data-category="poster">
+                    <div class="portfolio-image">
+                        <img src="https://images.pexels.com/photos/3184418/pexels-photo-3184418.jpeg?auto=compress&cs=tinysrgb&w=600" alt="Women's Conference Poster">
+                        <div class="portfolio-overlay">
+                            <div class="overlay-content">
+                                <h3>Women's Leadership</h3>
+                                <p>Conference poster celebrating female leaders</p>
+                                <div class="project-tags">
+                                    <span class="tag">Event</span>
+                                    <span class="tag">Empowerment</span>
+                                </div>
+                                <button class="view-project-btn" data-project="conference">View Project</button>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+                <div class="portfolio-item" data-category="digital">
+                    <div class="portfolio-image">
+                        <img src="https://images.pexels.com/photos/3184291/pexels-photo-3184291.jpeg?auto=compress&cs=tinysrgb&w=600" alt="Abstract Art Series">
+                        <div class="portfolio-overlay">
+                            <div class="overlay-content">
+                                <h3>Feminine Energy</h3>
+                                <p>Abstract art celebrating feminine power</p>
+                                <div class="project-tags">
+                                    <span class="tag">Abstract</span>
+                                    <span class="tag">Empowerment</span>
+                                </div>
+                                <button class="view-project-btn" data-project="feminine">View Project</button>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+                <div class="portfolio-item" data-category="branding">
+                    <div class="portfolio-image">
+                        <img src="https://images.pexels.com/photos/3184465/pexels-photo-3184465.jpeg?auto=compress&cs=tinysrgb&w=600" alt="Cafe Rebrand">
+                        <div class="portfolio-overlay">
+                            <div class="overlay-content">
+                                <h3>Rose Garden Cafe</h3>
+                                <p>Charming identity for artisan coffee shop</p>
+                                <div class="project-tags">
+                                    <span class="tag">Hospitality</span>
+                                    <span class="tag">Lifestyle</span>
+                                </div>
+                                <button class="view-project-btn" data-project="cafe">View Project</button>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+                <div class="portfolio-item" data-category="ui-ux">
+                    <div class="portfolio-image">
+                        <img src="https://images.pexels.com/photos/3184339/pexels-photo-3184339.jpeg?auto=compress&cs=tinysrgb&w=600" alt="Fashion E-commerce">
+                        <div class="portfolio-overlay">
+                            <div class="overlay-content">
+                                <h3>Ethereal Fashion</h3>
+                                <p>Luxury fashion e-commerce platform</p>
+                                <div class="project-tags">
+                                    <span class="tag">E-commerce</span>
+                                    <span class="tag">Fashion</span>
+                                </div>
+                                <button class="view-project-btn" data-project="fashion">View Project</button>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+                <div class="portfolio-item" data-category="illustration">
+                    <div class="portfolio-image">
+                        <img src="https://images.pexels.com/photos/3184418/pexels-photo-3184418.jpeg?auto=compress&cs=tinysrgb&w=600" alt="Portrait Illustrations">
+                        <div class="portfolio-overlay">
+                            <div class="overlay-content">
+                                <h3>Strong Women</h3>
+                                <p>Portrait series celebrating female entrepreneurs</p>
+                                <div class="project-tags">
+                                    <span class="tag">Portrait</span>
+                                    <span class="tag">Inspiration</span>
+                                </div>
+                                <button class="view-project-btn" data-project="portraits">View Project</button>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+            <div class="portfolio-cta">
+                <button class="btn btn-primary" onclick="scrollToSection('contact')">Start Your Project</button>
+            </div>
+        </div>
+    </section>
+
+    <!-- Process Section -->
+    <section id="process" class="process">
+        <div class="container">
+            <div class="section-header">
+                <h2 class="section-title">My Creative Process</h2>
+                <p class="section-subtitle">A collaborative journey from concept to beautiful reality</p>
+            </div>
+            <div class="process-timeline">
+                <div class="process-step">
+                    <div class="step-number">01</div>
+                    <div class="step-content">
+                        <h3>Discovery & Research</h3>
+                        <p>We start with deep conversations about your vision, goals, and target audience. I research your industry and competitors to understand the landscape.</p>
+                        <div class="step-features">
+                            <span>Brand Questionnaire</span>
+                            <span>Market Research</span>
+                            <span>Mood Boarding</span>
+                        </div>
+                    </div>
+                    <div class="step-visual">
+                        <i class="fas fa-search"></i>
+                    </div>
+                </div>
+                <div class="process-step">
+                    <div class="step-number">02</div>
+                    <div class="step-content">
+                        <h3>Concept Development</h3>
+                        <p>I explore multiple creative directions, sketching ideas and developing concepts that align with your brand personality and objectives.</p>
+                        <div class="step-features">
+                            <span>Sketching</span>
+                            <span>Concept Exploration</span>
+                            <span>Style Direction</span>
+                        </div>
+                    </div>
+                    <div class="step-visual">
+                        <i class="fas fa-lightbulb"></i>
+                    </div>
+                </div>
+                <div class="process-step">
+                    <div class="step-content">
+                        <h3>Design & Refinement</h3>
+                        <p>Bringing the chosen concept to life with careful attention to typography, color, and composition. We refine together until it's perfect.</p>
+                        <div class="step-features">
+                            <span>Digital Design</span>
+                            <span>Feedback Integration</span>
+                            <span>Refinement</span>
+                        </div>
+                    </div>
+                    <div class="step-visual">
+                        <i class="fas fa-palette"></i>
+                    </div>
+                    <div class="step-number">03</div>
+                </div>
+                <div class="process-step">
+                    <div class="step-content">
+                        <h3>Delivery & Launch</h3>
+                        <p>Final files delivered in all necessary formats, along with brand guidelines and ongoing support to ensure successful implementation.</p>
+                        <div class="step-features">
+                            <span>File Delivery</span>
+                            <span>Brand Guidelines</span>
+                            <span>Launch Support</span>
+                        </div>
+                    </div>
+                    <div class="step-visual">
+                        <i class="fas fa-rocket"></i>
+                    </div>
+                    <div class="step-number">04</div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Testimonials Section -->
+    <section id="testimonials" class="testimonials">
+        <div class="container">
+            <div class="section-header">
+                <h2 class="section-title">Client Love</h2>
+                <p class="section-subtitle">Trusted by amazing women entrepreneurs and forward-thinking brands</p>
+            </div>
+            <div class="testimonials-slider">
+                <div class="testimonial-item active">
+                    <div class="testimonial-content">
+                        <div class="testimonial-stars">
+                            <i class="fas fa-star"></i>
+                            <i class="fas fa-star"></i>
+                            <i class="fas fa-star"></i>
+                            <i class="fas fa-star"></i>
+                            <i class="fas fa-star"></i>
+                        </div>
+                        <div class="testimonial-text">
+                            <p>"Sofia's design work transformed our brand completely. Her ability to understand our feminine vision and translate it into compelling visuals exceeded all expectations. The attention to detail and elegant approach is unmatched."</p>
+                        </div>
+                        <div class="testimonial-author">
+                            <img src="https://images.pexels.com/photos/3184360/pexels-photo-3184360.jpeg?auto=compress&cs=tinysrgb&w=100" alt="Sarah Johnson">
+                            <div class="author-info">
+                                <h4>Sarah Johnson</h4>
+                                <p>Founder, Bloom Beauty</p>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+                <div class="testimonial-item">
+                    <div class="testimonial-content">
+                        <div class="testimonial-stars">
+                            <i class="fas fa-star"></i>
+                            <i class="fas fa-star"></i>
+                            <i class="fas fa-star"></i>
+                            <i class="fas fa-star"></i>
+                            <i class="fas fa-star"></i>
+                        </div>
+                        <div class="testimonial-text">
+                            <p>"Working with Sofia was an absolute pleasure. She brought fresh, feminine energy to our brand refresh and delivered designs that truly captured our company's essence. Professional, creative, and incredibly intuitive."</p>
+                        </div>
+                        <div class="testimonial-author">
+                            <img src="https://images.pexels.com/photos/3184360/pexels-photo-3184360.jpeg?auto=compress&cs=tinysrgb&w=100" alt="Michael Rodriguez">
+                            <div class="author-info">
+                                <h4>Emma Rodriguez</h4>
+                                <p>Creative Director, Rose Garden Cafe</p>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+                <div class="testimonial-item">
+                    <div class="testimonial-content">
+                        <div class="testimonial-stars">
+                            <i class="fas fa-star"></i>
+                            <i class="fas fa-star"></i>
+                            <i class="fas fa-star"></i>
+                            <i class="fas fa-star"></i>
+                            <i class="fas fa-star"></i>
+                        </div>
+                        <div class="testimonial-text">
+                            <p>"The UI/UX design for our wellness app was exceptional. Sofia's user-centered approach resulted in a 40% increase in user engagement. Her design process is thorough and the results speak for themselves."</p>
+                        </div>
+                        <div class="testimonial-author">
+                            <img src="https://images.pexels.com/photos/3184360/pexels-photo-3184360.jpeg?auto=compress&cs=tinysrgb&w=100" alt="Emma Chen">
+                            <div class="author-info">
+                                <h4>Luna Chen</h4>
+                                <p>Product Manager, Mindful Wellness</p>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+            <div class="testimonial-navigation">
+                <button class="testimonial-nav prev" onclick="changeTestimonial(-1)">‹</button>
+                <div class="testimonial-dots">
+                    <span class="dot active" onclick="currentTestimonial(1)"></span>
+                    <span class="dot" onclick="currentTestimonial(2)"></span>
+                    <span class="dot" onclick="currentTestimonial(3)"></span>
+                </div>
+                <button class="testimonial-nav next" onclick="changeTestimonial(1)">›</button>
+            </div>
+        </div>
+    </section>
+
+    <!-- Contact Section -->
+    <section id="contact" class="contact">
+        <div class="container">
+            <div class="section-header">
+                <h2 class="section-title">Let's Create Something Beautiful</h2>
+                <p class="section-subtitle">Ready to bring your beautiful vision to life? Let's collaborate.</p>
+            </div>
+            <div class="contact-content">
+                <div class="contact-info">
+                    <h3>Let's Connect</h3>
+                    <p>I'm always excited to work on meaningful projects and collaborate with passionate women entrepreneurs and purpose-driven brands.</p>
+                    <div class="contact-details">
+                        <div class="contact-item">
+                            <span class="contact-icon"><i class="fas fa-envelope"></i></span>
+                            <span>hello@sofiarose.design</span>
+                        </div>
+                        <div class="contact-item">
+                            <span class="contact-icon"><i class="fas fa-phone"></i></span>
+                            <span>+1 (555) 123-4567</span>
+                        </div>
+                        <div class="contact-item">
+                            <span class="contact-icon"><i class="fas fa-map-marker-alt"></i></span>
+                            <span>Los Angeles, CA</span>
+                        </div>
+                    </div>
+                    <div class="availability">
+                        <div class="availability-status">
+                            <div class="status-indicator available"></div>
+                            <span>Available for new projects</span>
+                        </div>
+                        <p class="availability-note">Currently booking for Q2 2025</p>
+                    </div>
+                    <div class="social-links">
+                        <a href="#" class="social-link">
+                            <i class="fab fa-linkedin"></i>
+                            <span>LinkedIn</span>
+                        </a>
+                        <a href="#" class="social-link">
+                            <i class="fab fa-behance"></i>
+                            <span>Behance</span>
+                        </a>
+                        <a href="#" class="social-link">
+                            <i class="fab fa-instagram"></i>
+                            <span>Instagram</span>
+                        </a>
+                        <a href="#" class="social-link">
+                            <i class="fab fa-dribbble"></i>
+                            <span>Dribbble</span>
+                        </a>
+                    </div>
+                </div>
+                <form class="contact-form" id="contactForm">
+                    <div class="form-header">
+                        <h3>Start Your Project</h3>
+                        <p>Tell me about your vision</p>
+                    </div>
+                    <div class="form-group">
+                        <input type="text" id="name" name="name" placeholder="Your Name" required>
+                        <label for="name">Your Name</label>
+                    </div>
+                    <div class="form-group">
+                        <input type="email" id="email" name="email" placeholder="Your Email" required>
+                        <label for="email">Your Email</label>
+                    </div>
+                    <div class="form-group">
+                        <select id="service" name="service" required>
+                            <option value="">Select a Service</option>
+                            <option value="branding">Brand Identity</option>
+                            <option value="ui-ux">UI/UX Design</option>
+                            <option value="print">Print & Digital</option>
+                            <option value="illustration">Illustration</option>
+                            <option value="consultation">Design Consultation</option>
+                        </select>
+                        <label for="service">Service Needed</label>
+                    </div>
+                    <div class="form-group">
+                        <select id="budget" name="budget" required>
+                            <option value="">Project Budget</option>
+                            <option value="under-2k">Under $2,000</option>
+                            <option value="2k-5k">$2,000 - $5,000</option>
+                            <option value="5k-10k">$5,000 - $10,000</option>
+                            <option value="10k-plus">$10,000+</option>
+                        </select>
+                        <label for="budget">Budget Range</label>
+                    </div>
+                    <div class="form-group">
+                        <input type="text" id="subject" name="subject" placeholder="Project Subject" required>
+                        <label for="subject">Project Subject</label>
+                    </div>
+                    <div class="form-group">
+                        <textarea id="message" name="message" placeholder="Tell me about your project vision..." required></textarea>
+                        <label for="message">Your Message</label>
+                    </div>
+                    <div class="form-group checkbox-group">
+                        <input type="checkbox" id="newsletter" name="newsletter">
+                        <label for="newsletter" class="checkbox-label">
+                            <span class="checkbox-custom"></span>
+                            Subscribe to my design newsletter for inspiration and tips
+                        </label>
+                    </div>
+                    <button type="submit" class="btn btn-primary">Send Message</button>
+                </form>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer class="footer">
+        <div class="container">
+            <div class="footer-content">
+                <div class="footer-main">
+                    <div class="footer-brand">
+                        <div class="footer-logo">SR</div>
+                        <h3>Sofia Rose</h3>
+                        <p>Creative Visual Designer</p>
+                    </div>
+                    <div class="footer-links">
+                        <div class="footer-column">
+                            <h4>Navigation</h4>
+                            <ul>
+                                <li><a href="#home">Home</a></li>
+                                <li><a href="#about">About</a></li>
+                                <li><a href="#services">Services</a></li>
+                                <li><a href="#portfolio">Portfolio</a></li>
+                            </ul>
+                        </div>
+                        <div class="footer-column">
+                            <h4>Services</h4>
+                            <ul>
+                                <li><a href="#services">Brand Identity</a></li>
+                                <li><a href="#services">UI/UX Design</a></li>
+                                <li><a href="#services">Print Design</a></li>
+                                <li><a href="#services">Illustration</a></li>
+                            </ul>
+                        </div>
+                        <div class="footer-column">
+                            <h4>Connect</h4>
+                            <ul>
+                                <li><a href="#contact">Contact</a></li>
+                                <li><a href="#">LinkedIn</a></li>
+                                <li><a href="#">Instagram</a></li>
+                                <li><a href="#">Behance</a></li>
+                            </ul>
+                        </div>
+                    </div>
+                </div>
+                <div class="footer-bottom">
+                    <p>&copy; 2025 Sofia Rose. All rights reserved.</p>
+                    <p>Crafted with love and passion for beautiful design ✨</p>
+                </div>
+            </div>
+        </div>
+    </footer>
+
+    <!-- Project Modal -->
+    <div class="modal" id="projectModal">
+        <div class="modal-content">
+            <span class="close">&times;</span>
+            <div class="modal-body" id="modalBody">
+                <!-- Project details will be loaded here -->
+            </div>
+        </div>
+    </div>
+
+    <!-- Back to Top Button -->
+    <button class="back-to-top" id="backToTop" onclick="scrollToTop()">
+        <i class="fas fa-arrow-up"></i>
+    </button>
+
+    <script src="script.js"></script>
+</body>
+</html>
