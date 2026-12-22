@@ -1,0 +1,20 @@
+{
+ "name": "Sofia Rose — Portfolio",
+ "short_name": "Sofia Rose",
+ "start_url": "./",
+ "scope": "./",
+ "display": "standalone",
+ "dir": "ltr",
+ "lang": "en",
+ "background_color": "#dfe6df",
+ "theme_color": "#dfe6df",
+ "icons": [
+  {
+   "src": "icon.svg",
+   "sizes": "any",
+   "type": "image/svg+xml",
+   "purpose": "any maskable"
+  }
+ ],
+ "description": "Sofia Rose — designer portfolio."
+}
